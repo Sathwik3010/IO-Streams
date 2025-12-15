@@ -1,0 +1,32 @@
+In files
+--------
+1.File
+2.FileWriter
+3.FileReader
+4.BufferedWriter
+5.BufferedReader
+6.PrintWriter
+=====================
+2.PrintWriter
+2.BufferedReader
+
+PrintWriter
+==========
+This is the most enhanced writer to write text data to the file.
+by using FileWriter and BufferedWriter we can write only character data to the file
+but by using PrintWriter we can write any type of data to the file.
+
+methods
+=======
+write(int ch);
+writer(char[] ch);
+write(String s);
+flush();
+close();
+
+print(char ch);
+print(int i);
+print(double d);
+print(Boolean b);
+print(String s);
+
