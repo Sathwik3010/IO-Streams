@@ -13,7 +13,7 @@ In files
 PrintWriter
 ==========
 This is the most enhanced writer to write text data to the file.
-by using FileWriter and BufferedWriter we can write only character data to the file
+by using FileWriter and BufferedWriter we can write only character data to the file,
 but by using PrintWriter we can write any type of data to the file.
 
 methods
@@ -29,4 +29,5 @@ print(int i);
 print(double d);
 print(Boolean b);
 print(String s);
+
 
